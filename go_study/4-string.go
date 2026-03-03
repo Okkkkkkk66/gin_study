@@ -40,6 +40,6 @@ func main() {
 	fmt.Println(user.GetInfo())
 
 	fmt.Println("------------------")
-	user := &UserModel{ID: 1002, Name: "张三", Age: 18}
-	fmt.Println(user.GetInfo())
+	user2 := &UserModel{ID: 1002, Name: "张三", Age: 18}
+	fmt.Println(user2.GetInfo())
 }
