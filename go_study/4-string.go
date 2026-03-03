@@ -39,5 +39,7 @@ func main() {
 	user := &UserModel{ID: 1001, Name: "张三", Age: 18}
 	fmt.Println(user.GetInfo())
 
+	fmt.Println("------------------")
+	user := &UserModel{ID: 1001, Name: "张三", Age: 18}
 	fmt.Println(user.GetInfo())
 }
