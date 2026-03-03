@@ -34,4 +34,8 @@ func main() {
 	names := make([]string, 0)
 	names = append(names, "张三", "李四", "王五")
 	fmt.Println(names)
+
+	fmt.Println("------------------")
+	user := &UserModel{ID: 1001, Name: "张三", Age: 18}
+	fmt.Println(user.GetInfo())
 }
